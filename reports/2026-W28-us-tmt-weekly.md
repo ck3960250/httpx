@@ -16,7 +16,7 @@
 
 **内存 = 最戏剧性的过山车 + 结构性里程碑**：周一 UBS/Citi/BofA 集体转多（UBS 把 Q3 DRAM 合约价预测从 +17% 上修至 **+32% QoQ**、BofA MU PT $1,550 / SNDK PT $2,500）→ 周二 Samsung 创纪录 Q2 初报（OP ₩89.4T、~19x YoY）反而引爆 **capex/供给恐慌**（Samsung 2026 产能 +~50%、SK Hynix 基建投资 >4x 计划外流出），MU/SNDK/WDC 单日 −7%、Kospi 一度触发熔断 → 周四全数逆转（WDC/STX +7%、SNDK +6%、MU +4.5%）→ 周五 **SK Hynix ADR 登陆 Nasdaq**：$149/ADR 定价、募资 **$26.5B = 史上最大外国公司美股上市**（超 Alibaba 2014 的 $25B）、首日收 $168.31（+13%）。但韩股本体周 −10.1%（₩2,425k → ₩2,180k）——ADR 定价压力 + "周期见顶" 争论未决。W27 的 "结构多头证据 vs 价格行为裂口" 本周变成了 "多头证据继续加厚（SK hynix 取消 LTA 价格上限、Kioxia 2026 售罄 + Bain 完全退出）vs 韩股本体继续走弱" 的新裂口。
 
-**Core 9 内部**：spender/semis 的 W27 反转本周部分延续、部分逆转——META +14.6% 一骑绝尘，AVGO +11.0%（**Apple >$30B 美产芯片大单**，7/08）与 AMD +5.6%（GS PT $450→$640）代表半导体的选择性修复；MSFT −1.4% 是 Core 9 唯一明确下跌的 spender（Wolfe 上修 FY27 capex 至 $270B、模型 FY27 FCF **−$17.4B**——"内存涨价吃掉 hyperscaler FCF" 成为新叙事）；NVDA +4.1%（周三中国 H200 限量放行 + 周四 +4%；Kyber/Rubin Ultra 延期报道被官方否认）；TSM +0.6%、AMZN +1.4%、GOOGL −0.3% 安静。QQQ +1.8% / SMH +3.2%——指数修复但未收复 6 月高点。
+**Core 9 内部**：spender/semis 的 W27 反转本周部分延续、部分逆转——META +14.6% 一骑绝尘，AVGO +11.0%（**Apple >$30B 美产芯片大单**，7/08）与 AMD +5.6%（GS PT $450→$640）代表半导体的选择性修复；MSFT −1.4% 是 Core 9 唯一明确下跌的 spender（Wolfe 上修 FY27 capex 至 $270B、模型 FY27 FCF **−$17.4B**——"内存涨价吃掉 hyperscaler FCF" 成为新叙事）；NVDA +4.1%（周三中国 H200 限量放行 + 周四 +4%；Kyber/Rubin Ultra 延期报道被官方否认，且 MS/Moore 周内与 Jensen/Kress 两日会谈给出工程级解释——Kyber 被更优机架架构取代、Rubin Ultra 仍在明年）；TSM +0.6%、AMZN +1.4%、GOOGL −0.3% 安静。QQQ +1.8% / SMH +3.2%——指数修复但未收复 6 月高点。
 
 **宏观加噪不改向**：7/08 FOMC minutes（Warsh 首次会议）偏鹰——18 人中 9 人预计年内至少加息一次；同日伊朗停火破裂、美军恢复打击，Brent +5.4% 至 $78.19、Dow 单日 −577，但科技当日即企稳、周四五收复。银行财报 7/14 开启财报季。
 
@@ -28,7 +28,7 @@
 
 | Ticker | 末收盘 (7/10) | 本周 (7/02→末) | 周内形态 | 一句话 |
 |---|---|---|---|---|
-| NVDA | 202.78 | **+4.1%** | 7/09 +4.0% 收 204.12（中国 H200 限量放行）→ 7/10 −0.7% | Kyber/Rubin Ultra 延期报道被官方否认；GS "21.7x compelling" |
+| NVDA | 202.78 | **+4.1%** | 7/09 +4.0% 收 204.12（中国 H200 限量放行）→ 7/10 −0.7% | MS 管理层会谈："增长加速 + 拓宽"、Kyber 换更优机架非延期；GS "21.7x compelling"、MS Top Pick + 价值股新角度 |
 | TSM | 436.96 | **+0.6%** | 全周窄幅；6 月营收发布因台风 Bavi 由 7/10 顺延至 7/13 | 7/16 Q2 print 前的静默；EMIB-T 叛逃余波（Google 3M+ TPU 交 INTC 封装） |
 | AMZN | 245.98 | **+1.4%** | 平静 | AWS Secret Cloud（国防）+ $1B IC 框架 + Claude Fable 5 上 Bedrock |
 | GOOGL | 358.89 (7/09)* | **−0.3%*** | 7/08 收 361.92 → 7/09 358.89 | Gemini 3.5 Pro 指向 ~7/17 发布（6 月延期后）；无声一周 |
@@ -81,9 +81,20 @@
 |---|---|
 | 本周 | +4.1%（194.83 → 202.78；7/09 收 204.12 全周高） |
 | 估值 | mcap ~$4.91T★；GS 称 ~21.7x 前瞻 P/E "compelling"；街均 PT ~$301.62（10 Strong Buy / 48 Buy / 2 Hold / 1 Sell） |
-| 催化 | 多：**中国限量放行 H200**（7/08 Bloomberg/The Information：Alibaba/ByteDance/DeepSeek 获批、总量 <20 万颗、逐案审批）——NVDA 当周最大单一利好、7/09 +4.0%；**Kyber（NVL144）/Rubin Ultra 延期至 2028 的 CNBC 报道被 NVIDIA 官方否认**（7/05–06）、股价 +1% 收复；DSX 收入分成模式落地中（CRWV/Lambda/NBIS 部署）。空：无新增——本周是罕见的零负面催化周 |
+| 催化 | 多：**MS（Joe Moore）与 Jensen/Kress 两日管理层会谈**（周内、加州；卖方纪要经渠道投递）——管理层口径 "增长**加速 + 拓宽**"、即便季度收入逼近 $100B（要点见下）；**中国限量放行 H200**（7/08 Bloomberg/The Information：Alibaba/ByteDance/DeepSeek 获批、总量 <20 万颗、逐案审批）——当周最大 tape 利好、7/09 +4.0%；**Kyber（NVL144）/Rubin Ultra 延期至 2028 的 CNBC 报道被官方否认**（7/05–06）、且管理层会谈中给出工程级拆解（见下）；DSX 收入分成模式落地中（CRWV/Lambda/NBIS 部署）。空：无新增——本周是罕见的零负面催化周 |
 
-**观点**：W27 我们写 "SA 的 2H FY27 高 consensus 20% 若 8 月末 print 兑现是最干净的 setup、7/13 前不加不减"——本周没有改变这个判断的信息，但有两个边际改善：(1) Kyber 延期报道的官方否认速度（数小时内）+ 股价正收，说明供应链负面叙事的半衰期在缩短；(2) 中国 H200 限量放行是被市场遗忘的期权重新入价——20 万颗上限本身收入贡献有限，但 "中国收入不再是零" 改变了 bear case 的下限。202.78 仍贴 200 心理位缠斗、未收复 W27 前高 236.54 的半山腰。维持 core HOLD，8 月末 print 前的每一次 200 下方都是 W27 判断的重申而非新信息。
+**MS 管理层会谈六要点**（Moore 纪要口径）：
+
+1. **需求结构三支柱**：AI labs 已占需求 ~20%（且在此前重度依赖 ASIC 的客户处**份额还在上升**）、传统 hyperscaler ~50%、企业/工业/主权/neocloud 为第三增长极——对单一客群的依赖在下降。
+2. **ASIC 共存论**：行业 check 显示 NVDA 仍是**最优 cost-per-token 经济性**——"更便宜的芯片 ≠ 更便宜的推理"；Moore 预计 NVDA 与 AVGO 的 AI 业务明年**双双 +80%+** = GPU 与自研硅是共荣市场而非零和。
+3. **CPU 成为大生意**：重申今年 **$20B CPU 收入目标**；近半机会在 head node 之外——standalone **Vera CPU 机架**（单线程性能优化、低核数、AI 内存优化）。
+4. **Rubin 路线图不变、Kyber 谢幕**：Rubin Ultra 仍在**明年**；Kyber 机架被**更优机架架构取代**、定性为常规迭代而非延期；800V 供电与光学 scale-up 均如期。
+5. **内存短缺看数年**：应对不是缩减 AI 部署，而是优化内存用量 + 网络替代 + 计算效率；Groq 的 SRAM 路线被引为内存架构持续演化的证据。Moore 强调：这些优化发生的原因是**需求压倒供给、而非需求走弱**。
+6. **Nemotron 开源模型**：垂直定制 + 企业全栈自持——半导体电路设计案例中定制开源模型胜过通用 frontier 模型。
+
+**+ 新增价值股视角**：Moore 重申 Top Pick，并提出 NVDA 正在从纯成长股变成**成长 + 价值双重叙事**——现金生成 + 资本回报升至**现金流的 50%+**，持仓基础从成长基金向价值/多元资金拓宽 = 收敛 NVDA 相对其他 megacap 的估值折价的潜在引擎。
+
+**观点**：W27 我们写 "SA 的 2H FY27 高 consensus 20% 若 8 月末 print 兑现是最干净的 setup、7/13 前不加不减"——本周信息把这个 setup 的天平明确朝上行挪了一格，四点：(1) **Kyber 争议本周内三段式了结**：报道 → 官方否认 → 管理层当面给出 "换更优机架" 的工程解释——供应链负面叙事的半衰期进一步缩短，且 "Rubin Ultra 明年不变" 现在是管理层口径而非仅公关否认；(2) **内存短缺表态是对本周最大新空头叙事的间接回应**——Wolfe 用内存成本把 MSFT FY27 FCF 做成 −$17.4B 的同一周，NVDA 管理层把同一瓶颈框成 "数年常态 + 效率创新催化"——两者共同确认内存是 2027 AI 经济学的轴心变量，分歧只在谁承担成本；(3) **AI labs ~20% + ASIC 共存 + AVGO 同步 +80%** 直接对冲 W27 周末供应链口径的空头读法（CoWoS 份额或滑向 ~55%）——若蛋糕以 80% 速度做大，份额稀释叙事的杀伤力有限，且本周 AVGO +11% 与 NVDA +4.1% 同涨正是 "共存论" 的 tape 印证；(4) **价值股角度是新的持仓结构期权**——~19–21.7x + 现金流 50%+ 回报的组合此前从未被主流卖方用 "value" 框架正面营销，若该叙事扩散，是估值折价（距街均 PT ~41–49%）收敛的独立引擎、不依赖 beat。新增可证伪跟踪项：$20B CPU 目标与 standalone Vera 机架的出货口径（最早 8 月末 print 可验）。维持 core HOLD、8 月末 print 是 "印了就涨" setup 的裁决——但在 Core 9 内部，NVDA 的多头证据密度经本周已重回第一。
 
 ### TSM
 
@@ -151,7 +162,7 @@
 |---|---|
 | 本周 | **+11.0%**（360.45 → ~400.23）——两周 "无声出血" 后的暴力翻案 |
 | 估值 | mcap ~$1.91T★（与公开页 "$1.9T" 交叉吻合） |
-| 催化 | 多（本周定义性）：**Apple 官宣 >$30B 多年期大单**（7/08、Apple Newsroom）——>150 亿颗美产芯片、Fort Collins 扩产；Evercore 称战略性利好；JPM 全球研究 strong-buy 单点名 AVGO。空：Erste（Engel）Buy→Hold 估值降级（7/07）——被 Apple 单完全淹没 |
+| 催化 | 多（本周定义性）：**Apple 官宣 >$30B 多年期大单**（7/08、Apple Newsroom）——>150 亿颗美产芯片、Fort Collins 扩产；Evercore 称战略性利好；JPM 全球研究 strong-buy 单点名 AVGO；MS NVDA 会谈纪要旁证——Moore 预计 **NVDA 与 AVGO AI 业务明年双双 +80%+**（GPU/ASIC 共存论、对 AVGO 同样是需求背书）。空：Erste（Engel）Buy→Hold 估值降级（7/07）——被 Apple 单完全淹没 |
 
 **观点**：W27 我们写 "叙事最受伤、技术面最弱（−0.3% 贴 200DMA）、不接刀，等 200DMA 方向选择 + Q2 财报季 ASIC 口径"——本周给出了方向选择，但**触发器不是我们等的那个**：翻案来自 Apple 的美国制造政治叙事大单，而非 ASIC 份额争论的解决。$30B/多年期摊到单年对 AVGO 收入弹性有限，其真正价值是：(1) 打断了 "MediaTek 分食 + Google 去 AVGO 化" 的单向叙事惯性；(2) 把 AVGO 挂进了 "美产芯片" 政策受益篮子。MediaTek 2027 份额翻倍的台系口径本周无新增（agent 核查：无 in-window 进展）= W27 的结构性担忧原样保留。+11% 后回到 200DMA 上方，"等方向选择" 的条件已满足——从 "不接刀" 升级为 "可持有观察"，9 月 print 的 AI 收入 guide 仍是多头翻案的正主。
 
@@ -213,6 +224,7 @@
 - **SK hynix LTA 取消价格上限**（TrendForce/SA、7/02）：3–5 年期、10–30% 预付、无上限跟随现货——与 MU 的 SCA（Q2'26 价上限 + 地板）模式正式分化。W27 Bernstein 量化的 "SNDK 合约质量 > MU" 之后，本周补上 "SKH 合约杠杆 > MU" 的第二块拼图。
 - **BofA（Arya）**：MU Buy/PT $1,550——"内存 = cloud AI capex 的 35–40%、却只有 ~10x 前瞻 P/E"；Citi 把 MU 放入 90 天上行催化观察名单；BofA SNDK PT $2,100→$2,500。
 - **Kioxia**：Bain 完全退出（7/08、2018 $18B LBO 创纪录回报离场、TOPIX 改制 + overhang 解除股价大涨）；2026 产出**售罄**；10 代 BiCS（332 层、密度 +59%）7/10 起 Kitakami Fab2 量产；计划 2Q27 Nasdaq ADR。
+- **需求侧确认（NVDA 管理层、MS 会谈口径）**：内存短缺预计持续**数年**；行业应对 = 优化用量/网络替代/计算效率（Groq SRAM 路线为架构演化证据）——Moore 强调这是 "需求压倒供给" 的优化、不是需求走弱。最大买方对 "紧缺常态化" 的口径与 UBS "undersupplied until 2Q28" 互为印证。
 
 **股价 tape（本周）**：
 
@@ -237,7 +249,7 @@
 2. **内存资本化里程碑**——SKHY $26.5B 史上最大外国公司美股 IPO（7x 超额、首日 +13%）+ Kioxia 2Q27 ADR 计划 + Samsung 权衡美股上市：内存资产的美股化重估通道打开。
 3. **合约定价权升级**——UBS Q3 +32% 预测 + SK hynix LTA 无上限 + BofA "内存 = 35–40% cloud capex、10x P/E" + Kioxia 售罄：供给紧缺的制度性证据继续加厚。
 4. **Apple ×2 的美产芯片政治叙事**——AVGO >$30B 大单（+11.0%）；INTC 的 Google 3M+ TPU 封装订单坐实：**"美国制造 AI 硅" 成为跨名共同主题**。
-5. **中国 H200 限量放行**——NVDA 中国期权重新入价；"Jevons 赢" 派的边际弹药。
+5. **NVDA 管理层信心周**——中国 H200 限量放行（中国期权重新入价、"Jevons 赢" 派边际弹药）+ MS 管理层会谈 "增长加速 + 拓宽"（AI labs ~20%、$20B CPU、Rubin 不变、NVDA/AVGO 明年双 +80%+）+ Top Pick 叠加 "价值股" 新框架（现金流 50%+ 回报）。
 6. **网安/软件轮动续演**——周一 CRWD +5%/PANW +4%/OKTA +4%（Scotiabank 集体上调、身份/暴露管理 = AI 受益者框架）；月度 PANW +28%/CRWD +22%/FTNT +18%、网安贴历史高位（Yahoo Chart of the Day）；PLTR 破 $300B 市值（NVDA 主权 AI 合作 + 美陆军 NGC2）。
 7. **neocloud 企稳**——CRWV 7/08 +7.75%（Wolfe OP/$150 维持、Q2 backlog 看 $110–115B）+ Galaxy Digital Helios 一期 133MW 15 年租约；NBIS $643M 收购 Eigen AI（推理优化、年内第二单）；IREN Freedom 上调 + Bernstein Buy/$100；Crusoe 传 ~$3B @ ~$30B 估值（~3x 上轮）——W27 "year-2/3 残值" 空头框架无新增证据、dip-buy 派本周得分。
 
@@ -346,6 +358,7 @@ W27（6/29–7/03）§6 小盘清单回溯——baseline = 7/02 收盘 → 7/10 
 - 价格：公开行情页与财经媒体收盘价报道交叉核对（stockanalysis.com / Google Finance / CNBC / Yahoo Finance / TradingView 等的搜索摘要层；本环境无行情 API、主要行情网站拒绝直接抓取）。单源或未见 "official close" 标注者已逐一标记：GOOGL、AMD 末收盘为 7/09 口径；AVGO 7/10 为盘中尾段口径（~400.23）；MU 7/10（973.70）为报价页 "as of 7/10" 口径；QQQ 7/07（709.43）单源；EWY 周中缺日；4 周基线仅 QQQ/SMH/SNDK/SK Hynix 可核。
 - 新闻：CNBC、Bloomberg、Yahoo Finance、TrendForce、Apple Newsroom、AWS News Blog、Korea JoongAng Daily、Saxo、24/7 Wall St、TipRanks、Investing.com、Motley Fool、StorageNewsletter、Benzinga 等（具体条目 URL 已在研究底稿归档：`reports/research-notes/`——如需逐条溯源可查）。
 - 财报日历：公开报道口径（JPM/BAC/C/WFC 7/14、ASML 7/15、TSM 7/16、TSMC 月度营收 7/13、AMD Advancing AI 7/22–23、RDDT 7/30）。
+- 卖方会谈纪要（渠道投递）：MS（Joe Moore）与 NVDA CEO/CFO 两日管理层会谈 takeaways（W28 周内、加州；用户 7/11 投递）——已并入 §3 NVDA / §3 AVGO / §4.5 / §5；此为本期唯一的非公开渠道输入、其余专有管线仍缺省。
 
 **本期缺省的 W27 专有管线（显式声明）**：
 
